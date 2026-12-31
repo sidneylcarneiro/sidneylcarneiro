@@ -1,59 +1,76 @@
 # Backend Developer | Python & FastAPI
 
-Profissional de TI com sólida experiência em suporte e infraestrutura (Debian/Linux), atualmente focando meu desenvolvimento profissional na construção de APIs robustas e escaláveis no backend web com FastAPI.
+Desenvolvedor Back-end com foco em **Python, FastAPI, SQL/PostgreSQL e Docker**, unindo base sólida em infraestrutura Linux e automação de processos para construir APIs seguras, testadas e prontas para produção.
 
 ---
 
-## 🚀 Tecnologias & Ferramentas
-* **Linguagens:** Python
-* **Frameworks:** FastAPI, Next.js
-* **Banco de Dados:** PostgreSQL, SQLAlchemy, SQLite
-* **Infraestrutura:** Docker, Debian Linux, Shell Script
-* **Testes & Qualidade:** Pytest, Pydantic (Validação de Dados)
-* **Segurança:** Autenticação JWT
+## 🛠️ Stack Principal
+
+- **Linguagens & Web:** Python, SQL, JavaScript, HTML5, CSS3
+- **Frameworks & APIs:** FastAPI, Pydantic, SQLAlchemy, APIs REST, JWT / OAuth2
+- **Banco de Dados:** PostgreSQL, SQLite, Modelagem Relacional e Otimização de Queries
+- **Infraestrutura & DevOps:** Docker, Linux (Debian), Shell Script, Git, GitHub Actions (CI/CD)
+- **Qualidade & Engenharia:** Pytest, Testes Unitários/Integração, Documentação OpenAPI/Swagger
 
 ---
 
-## 📂 Estudos de Casos & Resolução de Problemas
-Como parte da minha evolução técnica, estou documentando a resolução de 10 problemas críticos de backend que impactam a performance e segurança de aplicações reais.
+## 🏗️ Sistema em Produção
 
-1.  **[Validação de Dados com FastAPI & Pydantic](https://github.com/sidneylcarneiro/exercicio-validacao)**
-    * **Problema:** Entrada de dados inconsistentes (idades negativas, e-mails inválidos).
-    * **Solução:** Implementação de camadas de proteção com Pydantic Fields e tipos especializados.
-    * **Garantia:** Cobertura de testes unitários com Pytest.
-
-2.  **[Otimização de Queries - N+1 Problem](https://github.com/sidneylcarneiro/exercicio-n-plus-one)**
-    * **Problema:** Lentidão na API devido a múltiplas consultas ao banco de dados dentro de loops (N+1).
-    * **Solução:** Implementação de **Eager Loading** com `joinedload` do SQLAlchemy para reduzir 51 consultas para apenas 1.
-    * **Garantia:** Monitoramento de logs do Engine SQL para validação de performance.
-
-3.  **[Semântica HTTP e Status Codes](https://github.com/sidneylcarneiro/exercicio-http-semantics)**
-    * **Problema:** API retornando `200 OK` para todas as operações, mesmo quando itens não eram encontrados.
-    * **Solução:** Implementação de `HTTPException` e códigos de status adequados (`201` para criação, `204` para exclusão e `404` para recursos inexistentes).
-    * **Garantia:** Validação visual via Swagger UI e monitoramento de logs de rede.
-  
-4.  **[Gerenciamento de Variáveis de Ambiente e Segurança](https://github.com/sidneylcarneiro/exercicio-env-variables)**
-    * **Problema:** Credenciais sensíveis (URL de banco, tokens de API) fixadas diretamente no código-fonte (hardcoded), expondo a infraestrutura a vazamentos.
-    * **Solução:** Implementação do `pydantic-settings` para carregamento de configurações via arquivo `.env`, isolando os segredos da lógica da aplicação.
-    * **Garantia:** Configuração estrita do `.gitignore` validada via CLI para impedir o versionamento de dados confidenciais.
-
-5.  **[Organização e Arquitetura com APIRouter](https://github.com/sidneylcarneiro/exercicio-apirouter)**
-    * **Problema:** Arquivos `main.py` gigantes (monolíticos) causando dificuldade de manutenção e documentação confusa.
-    * **Solução:** Refatoração da arquitetura dividindo rotas por domínios de negócio utilizando o `APIRouter`.
-    * **Garantia:** Separação de responsabilidades (SoC) e organização visual automática via tags no Swagger UI.
-
-6.  **[Injeção de Dependências e Conexões Seguras](https://github.com/sidneylcarneiro/exercicio-injecao-dependencia)**
-    * **Problema:** Conexões de banco de dados presas (memory leaks) devido a exceções e erros não tratados nas rotas.
-    * **Solução:** Uso do sistema de `Depends` do FastAPI e funções geradoras (`yield` e `finally`) para garantir o fechamento de conexões de forma automática.
-    * **Garantia:** Logs de terminal comprovando o encerramento do banco de dados mesmo após requisições com código 404.
-
-7.  **[Performance com Tarefas em Segundo Plano](https://github.com/sidneylcarneiro/exercicio-background-tasks)**
-    * **Problema:** Gargalos de processamento síncrono (ex: envio de e-mails), travando a resposta da API e causando telas de carregamento infinito para o usuário.
-    * **Solução:** Implementação do `BackgroundTasks` para delegar tarefas pesadas para os bastidores.
-    * **Garantia:** Redução do tempo de resposta da API de 5 segundos para milissegundos, comprovado via logs de execução.
+### Estoque — Sistema Web de Gestão e Controle *(Projeto Privado)*
+Sistema web completo projetado e desenvolvido do zero para controle operacional, rastreabilidade e emissão de relatórios gerenciais em ambiente de produção.
+- **Stack:** Python, FastAPI, PostgreSQL, HTML5, CSS3, JavaScript e Docker.
+- **Arquitetura & Decisões Técnicas:**
+  - Estruturação modular em camadas (`APIRouter`, regras de negócio e camada de persistência).
+  - Controle de acesso com autenticação de usuários, operações completas de cadastro/edição e exclusão lógica para integridade histórica.
+  - Geração automatizada de relatórios gerenciais em PDF e ambiente padronizado via containers Docker com fluxo contínuo de entrega.
 
 ---
 
-## 📫 Perfil
-* **GitHub:** [sidneylcarneiro](https://github.com/sidneylcarneiro)
-* **Linkedin:** [sidneylcarneiro](https://linkedin.com/in/sidneylcarneiro)
+## 🧩 Engenharia Back-end & Resolução de Problemas
+
+Implementações práticas focadas em performance, segurança, arquitetura e testes em Python:
+
+1. **[Validação de Dados com FastAPI & Pydantic](https://github.com/sidneylcarneiro/exercicio-validacao)**
+   - **Problema:** Entrada de dados inconsistentes na API (valores inválidos e formatos incorretos).
+   - **Solução:** Camadas de validação estrita com Pydantic Fields e tipos especializados.
+   - **Garantia:** Cobertura de testes unitários automatizados com Pytest.
+
+2. **[Otimização de Queries — N+1 Problem](https://github.com/sidneylcarneiro/exercicio-n-plus-one)**
+   - **Problema:** Gargalo de latência causado por múltiplas consultas ao banco dentro de loops.
+   - **Solução:** *Eager Loading* com `joinedload` do SQLAlchemy, reduzindo 51 queries para apenas 1.
+   - **Garantia:** Auditoria via logs do Engine SQL validando a redução de chamadas.
+
+3. **[Semântica HTTP e Status Codes](https://github.com/sidneylcarneiro/exercicio-http-semantics)**
+   - **Problema:** Endpoints retornando `200 OK` indistintamente, inclusive para recursos inexistentes.
+   - **Solução:** Tratamento explícito com `HTTPException` e códigos semânticos (`201`, `204`, `404`).
+   - **Garantia:** Validação de contratos via Swagger UI e monitoramento de requisições.
+
+4. **[Variáveis de Ambiente e Segurança](https://github.com/sidneylcarneiro/exercicio-env-variables)**
+   - **Problema:** Credenciais e parâmetros sensíveis expostos no código-fonte.
+   - **Solução:** Isolamento de configurações com `pydantic-settings` e arquivos `.env`.
+   - **Garantia:** Políticas estritas de `.gitignore` verificadas via CLI.
+
+5. **[Modularização e Arquitetura com APIRouter](https://github.com/sidneylcarneiro/exercicio-apirouter)**
+   - **Problema:** Arquivos `main.py` monolíticos dificultando evolução e leitura da API.
+   - **Solução:** Separação de responsabilidades por domínios de negócio com `APIRouter`.
+   - **Garantia:** Documentação OpenAPI organizada por tags e manutenção desacoplada.
+
+6. **[Injeção de Dependências e Ciclo de Vida de Conexão](https://github.com/sidneylcarneiro/exercicio-injecao-dependencia)**
+   - **Problema:** Vazamento de conexões (*memory leaks*) em falhas e exceções não tratadas.
+   - **Solução:** Gerenciamento de sessão via `Depends` e geradores (`yield` / `finally`).
+   - **Garantia:** Encerramento determinístico de sessões comprovado em logs de execução.
+
+7. **[Processamento Assíncrono com Background Tasks](https://github.com/sidneylcarneiro/exercicio-background-tasks)**
+   - **Problema:** Rotinas pesadas bloqueando a resposta síncrona da API.
+   - **Solução:** Delegação de tarefas em segundo plano utilizando `BackgroundTasks`.
+   - **Garantia:** Redução do tempo de resposta da requisição de segundos para milissegundos.
+
+8. **[Desenvolvimento Orientado a Testes (TDD)](https://github.com/sidneylcarneiro/tdd)**
+   - **Foco:** Ciclo *Red-Green-Refactor* aplicado à construção de regras de negócio confiáveis em Python.
+
+---
+
+## 📫 Contato
+
+- **LinkedIn:** [linkedin.com/in/sidneylcarneiro](https://www.linkedin.com/in/sidneylcarneiro/)
+- **Atuação:** Remoto ou Rio de Janeiro - RJ
