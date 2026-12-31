@@ -14,8 +14,6 @@ Desenvolvedor Back-end com foco em **Python, FastAPI, SQL/PostgreSQL e Docker**,
 
 ---
 
-## 🏗️ Sistema em Produção
-
 ### Estoque — Sistema Web de Gestão e Controle *(Projeto Privado)*
 Sistema web completo projetado e desenvolvido do zero para controle operacional, rastreabilidade e emissão de relatórios gerenciais em ambiente de produção.
 - **Stack:** Python, FastAPI, PostgreSQL, HTML5, CSS3, JavaScript e Docker.
@@ -23,6 +21,11 @@ Sistema web completo projetado e desenvolvido do zero para controle operacional,
   - Estruturação modular em camadas (`APIRouter`, regras de negócio e camada de persistência).
   - Controle de acesso com autenticação de usuários, operações completas de cadastro/edição e exclusão lógica para integridade histórica.
   - Geração automatizada de relatórios gerenciais em PDF e ambiente padronizado via containers Docker com fluxo contínuo de entrega.
+
+### [Site Estética — Template de Landing Page](https://github.com/sidneylcarneiro/site_estetica) *(Modelo Demonstrativo)*
+Modelo/template responsivo de landing page desenvolvido para apresentação comercial a potenciais clientes (projeto demonstrativo, sem clientes atendidos).
+- **Stack:** HTML5, CSS3 e JavaScript.
+- **Foco:** Estruturação semântica, layout responsivo e organização visual voltada à conversão.
 
 ---
 
