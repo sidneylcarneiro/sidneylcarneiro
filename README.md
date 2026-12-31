@@ -22,8 +22,10 @@ Sistema web completo projetado e desenvolvido do zero para controle operacional,
   - Controle de acesso com autenticação de usuários, operações completas de cadastro/edição e exclusão lógica para integridade histórica.
   - Geração automatizada de relatórios gerenciais em PDF e ambiente padronizado via containers Docker com fluxo contínuo de entrega.
 
-### [Site Estética — Template de Landing Page](https://github.com/sidneylcarneiro/site_estetica) *(Modelo Demonstrativo)*
+### Site Estética — Template de Landing Page *(Modelo Demonstrativo)*
 Modelo/template responsivo de landing page desenvolvido para apresentação comercial a potenciais clientes (projeto demonstrativo, sem clientes atendidos).
+- **Demo ao vivo:** [sidneylcarneiro.github.io/site_estetica](https://sidneylcarneiro.github.io/site_estetica/)
+- **Código-fonte:** [github.com/sidneylcarneiro/site_estetica](https://github.com/sidneylcarneiro/site_estetica)
 - **Stack:** HTML5, CSS3 e JavaScript.
 - **Foco:** Estruturação semântica, layout responsivo e organização visual voltada à conversão.
 
