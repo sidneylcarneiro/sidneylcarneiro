@@ -14,6 +14,8 @@ Desenvolvedor Back-end com foco em **Python, FastAPI, SQL/PostgreSQL e Docker**,
 
 ---
 
+## 🏗️ Projetos & Arquitetura
+
 ### Estoque — Sistema Web de Gestão e Controle *(Projeto Privado)*
 Sistema web completo projetado e desenvolvido do zero para controle operacional, rastreabilidade e emissão de relatórios gerenciais em ambiente de produção.
 - **Stack:** Python, FastAPI, PostgreSQL, HTML5, CSS3, JavaScript e Docker.
